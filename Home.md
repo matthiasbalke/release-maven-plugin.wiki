@@ -1,6 +1,8 @@
 # flaws of maven-release-plugin
 * muplitple runs of compile and test 
 * multiple commits for version changing
+* two phases for preparation and releasing
+* not repeatable from the same source, because files are changed and committed during release
 
 # planned workflow
 
@@ -13,7 +15,12 @@
 
 # planned features
 * setting artefact(s) version
+ * [versions-maven-plugin](http://mojo.codehaus.org/versions-maven-plugin/)
 * compile
+ * [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/)
 * test
+ * [maven-surefire-plugin](http://maven.apache.org/surefire/maven-surefire-plugin/)
 * create a tag or branch
+ * [maven-release-plugin](http://maven.apache.org/maven-release/maven-release-plugin/)
 * deploy to artefact repository
+ * [maven-deploy-plugin](http://maven.apache.org/plugins/maven-deploy-plugin/)
